@@ -62,6 +62,7 @@ fun MainScreen(navController: NavHostController, viewModel: DashboardViewModel) 
         when (selectedItem) {
             "dashboard" -> DashboardScreen(viewModel)   // Muestra la pantalla de ingresos
             "budget" -> BudgetScreen(viewModel)         // Muestra la pantalla de gastos
+            "savings" -> SavingsScreen(viewModel)       // Muestra la pantalla de ahorros
         }
     }
 }
